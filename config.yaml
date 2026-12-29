@@ -58,7 +58,8 @@ params:
   fuseOpts:
     isCaseSensitive: false
     shouldSort: true
-    threshold: 0.4
+    threshold: 0.1
+    ignoreLocation: true
     minMatchCharLength: 2
     keys: ["title", "summary", "content"]
   # disableThemeToggle: false
