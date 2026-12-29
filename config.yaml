@@ -10,6 +10,23 @@ buildExpired: false
 
 enableEmoji: true
 
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON # needed for the search page
+
+menu:
+  main:
+    - identifier: archives
+      name: Archive
+      url: /archives/
+      weight: 10
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 20
+
 minify:
   disableXML: true
   minifyOutput: true
@@ -38,6 +55,12 @@ params:
   DateFormat: "January 2, 2006"
   defaultTheme: auto
   math: true
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    threshold: 0.4
+    minMatchCharLength: 2
+    keys: ["title", "summary", "content"]
   # disableThemeToggle: false
 
   # # read more about this section
@@ -61,9 +84,9 @@ params:
   homeInfoParams:
     Title: "Hi \U0001F9CC"
     Content: "I am Gokul, I am interested in Deep Learning, MLSystems and Compilers. 
-    Currently working on OnDevice Machine Learning, CoreML Tools @ Apple. I completed my masters in
-    computer science from NYU Courant, focusing on Deep Learning and Parallel computing. I also worked as an engineer at
-    Samsung Research Bangalore. Please, ignore grammatical errors in my blogs, most of the content is freestyled out of my mind."
+    Currently working on CoreAI Framework @ Apple. I completed my masters in
+    computer science from NYU Courant, focusing on Deep Learning and Parallel computing.
+    Please, ignore grammatical errors in my blogs, most of the content is freestyled out of my mind."
     imageUrl: "/images/gokul_profile_image.jpg"
     imageWidth: 30
     imageHeight: 30
